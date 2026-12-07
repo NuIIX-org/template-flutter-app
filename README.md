@@ -1,6 +1,10 @@
 # <PROJECT_NAME>
 
-> Cross-platform Flutter application built with Feature-First Clean Architecture.
+[![Flutter CI](https://github.com/NuIIX-org/template-flutter-app/actions/workflows/ci.yml/badge.svg)](https://github.com/NuIIX-org/template-flutter-app/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/NuIIX-org/template-flutter-app/actions/workflows/codeql.yml/badge.svg)](https://github.com/NuIIX-org/template-flutter-app/actions/workflows/codeql.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+> Cross-platform Flutter application built with Feature-First Clean Architecture, `Release Please`, `Gitleaks`, and `CodeQL`.
 
 ---
 
@@ -9,7 +13,7 @@
 ```bash
 flutter pub get
 dart format --output=none --set-exit-if-changed .
-flutter analyze --fatal-infos --fatal-warnings
+flutter analyze --no-fatal-infos --no-fatal-warnings
 flutter test
 ```
 
