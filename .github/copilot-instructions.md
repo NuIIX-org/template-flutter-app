@@ -14,3 +14,5 @@ Follow [`AGENTS.md`](../AGENTS.md), [`DART_ANALYZER.md`](../DART_ANALYZER.md), [
    - Enforce `///` DartDoc comments on public APIs (`public_member_api_docs`), valid `[Symbol]` `comment_references`, and zero `print()` calls (`avoid_print`).
 4. **Testing & Contracts:**
    - Require unit or widget tests in `test/` for new features and bug fixes, and `docs/adr/` updates for architectural changes.
+5. **BYOK & External Provider Model Sync:**
+   - Where BYOK or external providers are integrated, verify pre-load/startup logic on the device queries every configured provider, actualizes available models dynamically (no hardcoded-only catalogs), and exposes the full model list per provider for user selection.
